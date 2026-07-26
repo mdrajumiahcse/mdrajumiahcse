@@ -1,16 +1,72 @@
-## Hi there 👋
+# 👋 Hi, I'm Md. Raju Miah
 
-<!--
-**mdrajumiahcse/mdrajumiahcse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Front-End & WordPress Developer from Bangladesh 🇧🇩
 
-Here are some ideas to get you started:
+I am a passionate Front-End and WordPress Developer who enjoys building modern, responsive, and user-friendly websites. I specialize in creating clean, fast, and SEO-friendly websites using WordPress, Elementor, WooCommerce, HTML, CSS, JavaScript, and React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 🌱 Currently learning **React.js & Advanced JavaScript**
+* 💼 Working as a **Front-End & WordPress Developer**
+* 🎯 Passionate about Web Development & UI/UX
+* 🌍 Based in Bangladesh
+* 📫 Reach me on LinkedIn
+
+---
+
+## 🛠️ Skills
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+* React.js
+* WordPress
+* Elementor Pro
+* WooCommerce
+* Bootstrap
+* Tailwind CSS
+* Git & GitHub
+* Responsive Web Design
+
+---
+
+## 🌐 Portfolio
+
+**Portfolio:** https://mdrajumiah.vercel.app
+
+---
+
+## 🔗 Connect With Me
+
+* **LinkedIn:** https://www.linkedin.com/in/mdrajumiahcse/
+* **GitHub:** https://github.com/mdrajumiahcse
+* **DEVTO:** https://dev.to/mdrajumiahcse
+* **AboutMe:** https://about.me/mdrajumiah
+* **Facebook:** https://www.facebook.com/mdrajumiahcse/
+* **Instagram:** https://instagram.com/mdrajumiahcse
+* **X:** https://x.com/mdrajumiahcse
+
+---
+
+## 💡 What I Do
+
+* Responsive Website Development
+* WordPress Website Design
+* WooCommerce Store Development
+* Landing Pages
+* Website Speed Optimization
+* Bug Fixing
+* Website Maintenance
+
+---
+
+## 📌 Goals
+
+* Build high-quality websites.
+* Learn new technologies every day.
+* Contribute to open-source projects.
+* Help businesses grow online.
+
+---
+
+⭐ Thanks for visiting my profile!
